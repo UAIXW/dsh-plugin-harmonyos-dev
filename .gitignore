@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+*.tgz
+.npm/
+coverage/
+
+# vendor/node_modules is committed on purpose: the bundle ships its pinned
+# CodeGenie MCP and macOS arm64 binary so no network install is required.

@@ -1,0 +1,37 @@
+- insert:
+    - id: harmonyos-dev-ui
+      name: ./index.js
+    - id: harmonyos-dev-knowledge
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: harmonyos_knowledge
+        transport: streamable-http
+        url: https://connect-api.cloud.huawei.com/api/developerknowledge/mcp
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: true
+    - id: harmonyos-dev-codegenie
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [harmonyosDev]
+      config:
+        serverName: deveco_codegenie
+        transport: stdio
+        command: !!js ctx.get('harmonyosDev').paths.nodePath
+        args:
+          - !!js ctx.get('harmonyosDev').paths.codegenieEntry
+        cwd: !!js ctx.get('harmonyosDev').paths.root
+        env:
+          DEVECO_PATH: !!js ctx.get('harmonyosDev').paths.devEcoPath
+          PATH: !!js ctx.get('harmonyosDev').paths.pathEnv
+          ELECTRON_RUN_AS_NODE: '1'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 600000
+        failOnStartupError: true
+    - id: harmonyos-dev-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      inject: [harmonyosDev]
+      config:
+        providerName: harmonyos-dev
+        includeDefaultRoots: false
+        watch: false
+        bundledSkillDir: !!js ctx.get('harmonyosDev').paths.skillDir

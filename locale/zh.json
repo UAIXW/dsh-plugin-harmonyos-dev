@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "鸿蒙应用开发",
+    "description": "为 DeepSeek Harness 增加鸿蒙开发能力：harmonyos-dev 技能、华为鸿蒙开发者知识 MCP、本机 DevEco CodeGenie MCP（@deveco-codegenie/mcp 1.1.11）和右侧栏工作台。工作台可查看服务、环境与工程状态，定位工程、检查改动的 ArkTS、构建、刷新设备并启动应用，同时显示执行状态、结果与工具输出。知识检索会把查询发送到 connect-api.cloud.huawei.com；CodeGenie 使用本机 DevEco Studio。关闭本插件即可移除这些能力。"
+  }
+}

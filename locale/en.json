@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "HarmonyOS development",
+    "description": "Adds HarmonyOS development support to DeepSeek Harness: the harmonyos-dev skill, Huawei's HarmonyOS developer-knowledge MCP, the local DevEco CodeGenie MCP (@deveco-codegenie/mcp 1.1.11), and a right-sidebar workbench. The workbench shows service, runtime and project status; locates the project; checks changed ArkTS; builds; lists devices and launches apps; and displays operation status, results and tool output. Knowledge searches are sent to connect-api.cloud.huawei.com; CodeGenie uses the local DevEco Studio. Turn this plugin off to remove these capabilities."
+  }
+}

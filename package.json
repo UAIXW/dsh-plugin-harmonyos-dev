@@ -1,0 +1,70 @@
+{
+  "name": "dsh-plugin-harmonyos-dev",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "HarmonyOS development skill, MCP connections and a right-sidebar workbench for DeepSeek Harness",
+  "license": "MIT",
+  "author": "UAIXW",
+  "homepage": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UAIXW/dsh-plugin-harmonyos-dev.git"
+  },
+  "bugs": {
+    "url": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "harmonyos",
+    "arkts",
+    "deveco",
+    "mcp"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "check": "node --check client.js && node --check index.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "locale/*.json",
+    "icon.svg",
+    "skills",
+    "vendor"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
