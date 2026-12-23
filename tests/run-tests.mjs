@@ -65,7 +65,7 @@ await test('manifest, exports, files and package patch are coherent', () => {
   assert.equal(manifest.name, 'dsh-plugin-harmonyos-dev');
   assert.equal(manifest.private, undefined);
   assert.equal(manifest.license, 'MIT');
-  assert.equal(manifest.version, '0.3.2');
+  assert.equal(manifest.version, '0.3.3');
   assert.equal(manifest.exports['.'], './index.js');
   assert.equal(manifest.exports['./client'], './client.js');
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml');
@@ -511,7 +511,7 @@ await test('client plugin registers live title + body, localizes copy, and rende
   let last = null;
   function makeStatus() {
     return {
-      plugin: { version: '0.3.2', root: '/tmp/plugin', vendorPresent: true, environmentPresent: true },
+      plugin: { version: '0.3.3', root: '/tmp/plugin', vendorPresent: true, environmentPresent: true },
       environment: {
         platform: 'darwin-arm64',
         devEco: { installed: true, path: '/Applications/DevEco-Studio.app', version: '26.0.1.450' },
@@ -617,7 +617,7 @@ await test('README and metadata mention the workbench and current version', () =
   assert.match(en.meta.description, /right[-\s]sidebar/i);
   const readme = read('README.md');
   assert.match(readme, /右侧栏工作台/);
-  assert.match(readme, /0\.3\.2/);
+  assert.match(readme, /0\.3\.3/);
   assert.ok(!readme.includes('/Users/yezi/DevEcoStudioProjects/Shike/ShiGuangJi'));
 });
 

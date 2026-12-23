@@ -508,19 +508,6 @@ window.__ModuleLoader__.load({
 
 /* Polished surface layer: a tonal hero, calmer cards, accent pills. */
 .hdev-root > * { flex-shrink: 0; }
-.hdev-root {
-  gap: 18px;
-  padding: 18px 16px 30px;
-  scrollbar-width: thin;
-  scrollbar-color: var(--dsw-alias-border-l2) transparent;
-}
-.hdev-root::-webkit-scrollbar { width: 8px; }
-.hdev-root::-webkit-scrollbar-thumb {
-  border: 2px solid transparent;
-  border-radius: 999px;
-  background: var(--dsw-alias-border-l2);
-  background-clip: padding-box;
-}
 .hdev-head {
   position: relative;
   overflow: hidden;
@@ -735,8 +722,20 @@ window.__ModuleLoader__.load({
 }
 
 /* Compact type scale: the sidebar is a dense tool surface, not a landing page. */
-.hdev-root { gap: 14px; padding: 14px 14px 24px; font-size: 0.84em; line-height: 1.5; }
-.hdev-head { gap: 9px; padding: 12px; border-radius: 14px; }
+.hdev-root { min-height: 0; overflow: hidden; gap: 0; padding: 0; font-size: 0.84em; line-height: 1.5; }
+.hdev-root > .hdev-head { flex: none; margin: 14px 14px 0; gap: 9px; padding: 12px; border-radius: 14px; }
+.hdev-scroll {
+  box-sizing: border-box;
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+  padding: 12px 14px 24px;
+}
+.hdev-root > .hdev-scroll { flex: 1 1 0; }
+.hdev-scroll > * { flex-shrink: 0; }
 .hdev-mark { flex-basis: 38px; width: 38px; height: 38px; border-radius: 11px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--dsw-alias-brand-primary) 7%, transparent); }
 .hdev-title { font-size: 1.12em; }
 .hdev-subtitle { margin-top: 2px; font-size: 0.78em; }
@@ -1152,6 +1151,9 @@ window.__ModuleLoader__.load({
           ),
         ),
 
+        h(
+          'div',
+          { className: 'hdev-scroll' },
         loadError
           ? h(
               'div',
@@ -1600,6 +1602,7 @@ window.__ModuleLoader__.load({
             copyFeedback !== null ? (copyFeedback.ok ? t('panel.copied') : t('panel.copyFailed')) : ''),
         ),
         h('p', { className: 'hdev-footnote' }, t('panel.footnote')),
+        ),
       );
     }
 

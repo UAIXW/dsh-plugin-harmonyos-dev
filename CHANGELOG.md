@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.3 — 2026-12-23
+
+- Rework scrolling: the hero header stays fixed while only the content below scrolls
+  in its own `.hdev-scroll` viewport, which fills the remaining pane height
+  (`flex: 1 1 0; min-height: 0`). This removes the earlier shifted/cropped scroll
+  region and the oversized custom scrollbar; scrolling now uses the host's own
+  scrollbar skin and tokens.
+- Carries forward the 0.3.2 compact typography and 0.3.1 header-height fix.
+
 ## 0.3.2 — 2026-12-23
 
 - Tighten the right-sidebar type scale and spacing: a 0.84em base (about 13–14px
