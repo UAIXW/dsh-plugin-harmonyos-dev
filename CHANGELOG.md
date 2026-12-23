@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.4 — 2026-12-23
+
+- Fix the double scrollbar introduced in 0.3.3: the workbench root now flexes
+  (`flex: 1 1 auto; height: auto`) inside the tab body instead of claiming 100%
+  height with extra margins, so the outer pane does not also become scrollable.
+  Only `.hdev-scroll` owns the scrollbar.
+
 ## 0.3.3 — 2026-12-23
 
 - Rework scrolling: the hero header stays fixed while only the content below scrolls

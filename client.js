@@ -722,7 +722,7 @@ window.__ModuleLoader__.load({
 }
 
 /* Compact type scale: the sidebar is a dense tool surface, not a landing page. */
-.hdev-root { min-height: 0; overflow: hidden; gap: 0; padding: 0; font-size: 0.84em; line-height: 1.5; }
+.hdev-root { flex: 1 1 auto; min-height: 0; height: auto; overflow: hidden; gap: 0; padding: 0; font-size: 0.84em; line-height: 1.5; }
 .hdev-root > .hdev-head { flex: none; margin: 14px 14px 0; gap: 9px; padding: 12px; border-radius: 14px; }
 .hdev-scroll {
   box-sizing: border-box;
