@@ -2,11 +2,20 @@ name: test
 
 on:
   push:
+    branches: [main]
   pull_request:
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   test:
-    runs-on: macos-latest
+    # These tests cover pure logic and a mocked Host/Client runtime, so they
+    # run on Linux without waiting for the scarce macOS runner pool. The
+    # package itself remains macOS arm64-only because of the vendored binary.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
