@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "HarmonyOS development plugins",
+    "zh": "鸿蒙应用开发插件"
+  },
+  "description": {
+    "en": "Plugins for HarmonyOS application development with DeepSeek Harness.",
+    "zh": "在 DeepSeek Harness 中开发鸿蒙应用的插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-harmonyos-dev",
+      "title": {
+        "en": "HarmonyOS development",
+        "zh": "鸿蒙应用开发"
+      },
+      "description": {
+        "en": "HarmonyOS development skill, Huawei developer-knowledge MCP, local DevEco CodeGenie MCP and a right-sidebar workbench for checks, builds and device launches.",
+        "zh": "鸿蒙应用开发 skill、华为鸿蒙开发者知识 MCP、本机 DevEco CodeGenie MCP，以及可检查、构建和启动设备的右侧栏工作台。"
+      },
+      "icon": "https://raw.githubusercontent.com/UAIXW/dsh-plugin-harmonyos-dev/main/icon.svg",
+      "author": "UAIXW",
+      "homepage": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev#readme",
+      "repository": {
+        "url": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798039206,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev",
+            "commit": "863420824b8e252115812ca0a464ac0b9a14ac7d"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
