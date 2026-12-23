@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 — 2026-12-23
+
+- Visual polish for the right-sidebar workbench: tonal gradient hero, accent-marked
+  section headings, status pills on service rows, softer cards and inputs, pill-shaped
+  accent buttons, elevated prompt cards, refined scrollbar/focus rings and reduced-motion
+  handling. Layout and accessibility semantics stay the same.
+
 ## 0.2.1 — 2026-12-23
 
 - Fix the workbench RPC channel not registering on a fresh DSH start: wait for both
