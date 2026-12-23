@@ -733,6 +733,38 @@ window.__ModuleLoader__.load({
   .hdev-prompt:hover:not(:disabled) { transform: none; }
   .hdev-btn:active:not(:disabled) { transform: none; }
 }
+
+/* Compact type scale: the sidebar is a dense tool surface, not a landing page. */
+.hdev-root { gap: 14px; padding: 14px 14px 24px; font-size: 0.84em; line-height: 1.5; }
+.hdev-head { gap: 9px; padding: 12px; border-radius: 14px; }
+.hdev-mark { flex-basis: 38px; width: 38px; height: 38px; border-radius: 11px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--dsw-alias-brand-primary) 7%, transparent); }
+.hdev-title { font-size: 1.12em; }
+.hdev-subtitle { margin-top: 2px; font-size: 0.78em; }
+.hdev-ghost-btn { padding: 4px 9px; font-size: 0.76em; }
+.hdev-root .hdev-section { gap: 7px; }
+.hdev-section-title { font-size: 0.8em; letter-spacing: 0.04em; }
+.hdev-hint { font-size: 0.8em; }
+.hdev-panel-card { border-radius: 12px; }
+.hdev-service { gap: 10px; padding: 9px 11px; }
+.hdev-service-name { line-height: 1.4; }
+.hdev-service-meta { font-size: 0.8em; }
+.hdev-status-pill { padding: 0 7px; font-size: 0.74em; }
+.hdev-project { padding: 10px 12px; border-radius: 12px; }
+.hdev-label { font-size: 0.8em; }
+.hdev-path { font-size: 0.84em; line-height: 1.5; }
+.hdev-meta { font-size: 0.8em; line-height: 1.5; }
+.hdev-action { gap: 8px; padding: 11px 12px; border-radius: 12px; }
+.hdev-action-title { font-size: 0.97em; }
+.hdev-action-body { font-size: 0.8em; line-height: 1.5; }
+.hdev-btn { padding: 5px 11px; font-size: 0.8em; }
+.hdev-field-label { font-size: 0.8em; }
+.hdev-input, .hdev-select { padding: 6px 9px; font-size: 0.84em; }
+.hdev-check { font-size: 0.82em; }
+.hdev-prompt { padding: 10px 11px; border-radius: 12px; font-size: 0.96em; }
+.hdev-prompt-action { padding: 0 8px; font-size: 0.76em; }
+.hdev-result, .hdev-running { padding: 10px 11px; border-radius: 12px; }
+.hdev-result-message { line-height: 1.5; }
+.hdev-footnote { font-size: 0.8em; }
 `;
 
     /** The plugin's own mark, redrawn in the host's inherited color. */

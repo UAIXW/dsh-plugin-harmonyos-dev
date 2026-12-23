@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2 — 2026-12-23
+
+- Tighten the right-sidebar type scale and spacing: a 0.84em base (about 13–14px
+  under the host default), smaller hero title, buttons, status pills, inputs and
+  example cards, with slightly denser section and card padding.
+
 ## 0.3.1 — 2026-12-23
 
 - Fix the workbench header being compressed and clipped inside the scrolling flex
