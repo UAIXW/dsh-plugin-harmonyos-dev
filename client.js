@@ -507,6 +507,7 @@ window.__ModuleLoader__.load({
 }
 
 /* Polished surface layer: a tonal hero, calmer cards, accent pills. */
+.hdev-root > * { flex-shrink: 0; }
 .hdev-root {
   gap: 18px;
   padding: 18px 16px 30px;

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-12-23
+
+- Fix the workbench header being compressed and clipped inside the scrolling flex
+  column: direct children of `.hdev-root` now keep their natural height.
+
 ## 0.3.0 — 2026-12-23
 
 - Visual polish for the right-sidebar workbench: tonal gradient hero, accent-marked

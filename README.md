@@ -3,7 +3,7 @@
 给 DeepSeek Harness 增加鸿蒙应用开发能力：`harmonyos-dev` skill、华为鸿蒙开发者知识 MCP、本机 DevEco CodeGenie MCP，以及一个可实际操作的右侧栏工作台。
 
 - npm 包名：`dsh-plugin-harmonyos-dev`
-- 当前版本：`0.3.0`
+- 当前版本：`0.3.1`
 - 仓库：<https://github.com/UAIXW/dsh-plugin-harmonyos-dev>
 - 许可：MIT（见 [LICENSE](./LICENSE)；随包第三方组件见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)）
 
@@ -18,7 +18,7 @@
 
 ## 安装
 
-发布后可在 DSH 插件页添加 npm 包 `dsh-plugin-harmonyos-dev@0.3.0`；或者使用 GitHub 仓库：
+发布后可在 DSH 插件页添加 npm 包 `dsh-plugin-harmonyos-dev@0.3.1`；或者使用 GitHub 仓库：
 
 ```bash
 git clone https://github.com/UAIXW/dsh-plugin-harmonyos-dev.git
@@ -113,9 +113,9 @@ npm pack --dry-run
 npm publish --access public
 ```
 
-GitHub 仓库使用 `v0.3.0` 等标签发布版本；如需进入 DSH 的「发现」页，按 DSH 插件索引格式生成 `index.json`（`format: 1`，版本 `source` 为 `npm` 或固定 commit 的 `git`），并把索引和图标放到静态站点。
+GitHub 仓库使用 `v0.3.1` 等标签发布版本；如需进入 DSH 的「发现」页，按 DSH 插件索引格式生成 `index.json`（`format: 1`，版本 `source` 为 `npm` 或固定 commit 的 `git`），并把索引和图标放到静态站点。
 
-## 验证状态（v0.3.0，2026-12-23）
+## 验证状态（v0.3.1，2026-12-23）
 
 - `node tests/run-tests.mjs`：全部通过。
 - npm 打包试跑（`npm pack --dry-run`）：清单包含 `client.js`、host 模块、skill、locale、LICENSE、第三方声明以及完整 vendored CodeGenie 入口与 darwin-arm64 二进制。
