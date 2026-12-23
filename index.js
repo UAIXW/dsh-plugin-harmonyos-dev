@@ -416,11 +416,10 @@ export function apply(ctx, config = {}) {
     }
   };
 
-  ctx.inject(['connection'], scope => {
-    scope.effect(
-      () => scope.connection.rpc.handle(CHANNEL, handleRpc),
-      'harmonyos-dev: workbench RPC channel',
-    );
+  // Wait for both services: rpc.handle needs a WebServer to mount its route,
+  // and on a fresh Host boot `connection` can become active first.
+  ctx.inject(['connection', 'webServer'], scope => {
+    scope.connection.rpc.handle(CHANNEL, handleRpc);
   });
 
   ctx.effect(() => () => {
