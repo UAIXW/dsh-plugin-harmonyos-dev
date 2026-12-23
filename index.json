@@ -27,12 +27,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798039206,
+          "version": "0.2.1",
+          "publishTimestamp": 1798039987,
           "source": {
             "type": "git",
             "url": "https://github.com/UAIXW/dsh-plugin-harmonyos-dev",
-            "commit": "863420824b8e252115812ca0a464ac0b9a14ac7d"
+            "commit": "b6a41c04c2e17c0f7b70794317316eace6c64cca"
           },
           "engines": {
             "dsh": "^0.3.0-rc.5"
