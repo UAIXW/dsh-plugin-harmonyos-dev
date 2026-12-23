@@ -736,6 +736,11 @@ window.__ModuleLoader__.load({
 }
 .hdev-root > .hdev-scroll { flex: 1 1 0; }
 .hdev-scroll > * { flex-shrink: 0; }
+/* The hosting pane is an auto scroller. While this workbench owns a pane,
+   let .hdev-scroll be its only scroll surface and clip any unrelated overflow
+   the pane might otherwise turn into a second scrollbar. */
+[data-dockkit-pane-body]:has(.hdev-root),
+[data-dockkit-float] > div:has(.hdev-root) { overflow: hidden; }
 .hdev-mark { flex-basis: 38px; width: 38px; height: 38px; border-radius: 11px; box-shadow: 0 0 0 3px color-mix(in srgb, var(--dsw-alias-brand-primary) 7%, transparent); }
 .hdev-title { font-size: 1.12em; }
 .hdev-subtitle { margin-top: 2px; font-size: 0.78em; }

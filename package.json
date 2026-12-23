@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-harmonyos-dev",
-  "version": "0.3.4",
+  "version": "0.3.6",
   "type": "module",
   "description": "HarmonyOS development skill, MCP connections and a right-sidebar workbench for DeepSeek Harness",
   "license": "MIT",

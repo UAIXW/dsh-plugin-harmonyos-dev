@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.6 — 2026-12-23
+
+- Diagnosed the remaining double scrollbar with live DOM metrics: `.hdev-root`,
+  `.tabBody` and the inner `.hdev-scroll` were sized correctly, but the host
+  `paneBody` still reported `scrollHeight 1040 > clientHeight 782` for unrelated
+  overflow. Scope `overflow: hidden` to the host pane that contains this workbench
+  (`[data-dockkit-pane-body]:has(.hdev-root)` and the floating-panel equivalent),
+  so `.hdev-scroll` is the only scroll surface while this tab is shown.
+- Remove the temporary layout diagnostic code and RPC endpoint.
+
 ## 0.3.4 — 2026-12-23
 
 - Fix the double scrollbar introduced in 0.3.3: the workbench root now flexes
